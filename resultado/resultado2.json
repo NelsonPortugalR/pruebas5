@@ -1,0 +1,13 @@
+{
+ "comprobaciones": [
+  "ok · responde 200",
+  "ok · es la versión con los últimos ajustes",
+  "ok · sin desborde horizontal",
+  "ok · el botón de enviar se ve sin deslizar (termina en 749 de 780 px)",
+  "ok · las casillas de cada fila miden lo mismo: [39, 39, 39, 39]",
+  "ok · vacío: pide el nombre y no envía",
+  "ok · al bajar aparece la barra fija",
+  "ok · sin errores: []"
+ ],
+ "fallos": []
+}
