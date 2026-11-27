@@ -1,0 +1,28 @@
+{
+ "comprobaciones": [
+  "ok · la página responde 200 en https://ollasarequipa.com/cotiza?ref=google/prueba&v=precios",
+  "ok · lleva noindex",
+  "ok · cargan las dos tipografías",
+  "ok · titular de la variante: ['Precios de Rena Ware en Arequipa']",
+  "ok · sin desborde horizontal",
+  "ok · ninguna imagen rota",
+  "ok · el botón de enviar se ve sin deslizar (termina en 736 de 780 px)",
+  "ok · la base responde al formulario: {'estado': 200, 'json': {'ok': True, 'codigo': 'WEB-0003'}}",
+  "ok · devuelve un código: WEB-0003",
+  "ok · aparece la confirmación con nombre, número y código",
+  "ok · el WhatsApp de la confirmación lleva el código y la referencia",
+  "ok · sin errores en la consola: []",
+  "ok · ninguna imagen rota al bajar",
+  "ok · no está en el sitemap",
+  "ok · el inicio no la enlaza",
+  "ok · computadora: variante de marca"
+ ],
+ "fallos": [],
+ "rpc": {
+  "estado": 200,
+  "json": {
+   "ok": true,
+   "codigo": "WEB-0003"
+  }
+ }
+}
