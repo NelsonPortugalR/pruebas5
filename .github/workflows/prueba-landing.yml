@@ -18,7 +18,7 @@ jobs:
           pip install -q playwright
           python3 -m playwright install --with-deps chromium > /dev/null
       - name: Probar la landing publicada
-        run: python3 prueba_landing.py
+        run: python3 prueba_vista.py   # segunda pasada: sin enviar el formulario
       - name: Guardar el resultado en esta rama
         if: always()
         run: |
